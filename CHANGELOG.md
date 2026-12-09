@@ -1,6 +1,6 @@
-### v0.47.1 (2026-11-05)
+### v0.48.0 (2026-11-05)
 
-* Update to demonstrate support with Jujutsu v0.47.1.
+* Update to demonstrate support with Jujutsu v0.48.0.
 
 ### v0.46.0 (2026-10-21)
 
